@@ -26,7 +26,7 @@ If a ticket can't be understood without a real value, point to where it lives (a
 - **Apply / remove labels**: `gh issue edit <number> --add-label "..."` / `--remove-label "..."`
 - **Close**: `gh issue close <number> --comment "..."`
 
-The repo is `leondore/schoolbot`. The remote goes through exe.dev's GitHub proxy (`github.int.exe.xyz`); `gh` is authenticated against it and infers the repo automatically when run inside the clone.
+The repo is `leondore/schoolbot`; `gh` infers it automatically when run inside the clone.
 
 ## Pull requests as a triage surface
 
