@@ -1,0 +1,36 @@
+# Real school content for evals: flyers, Messages, case files (ADR 0008)
+testdata/
+
+# Scratch notes
+.scratch/
+
+# Private config: Chats, Children, Telegram IDs, calendar ID (ADR 0008).
+# Only the placeholder example is committed.
+private-config*.json
+private-config*.jsonc
+!private-config.example.json
+!private-config.example.jsonc
+
+# Secrets
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+*.pem
+*.key
+
+# Dependencies and build output
+node_modules/
+dist/
+coverage/
+.wrangler/
+*.tsbuildinfo
+
+# Editors and OS
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
