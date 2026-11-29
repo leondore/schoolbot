@@ -1,0 +1,5 @@
+packages:
+  - worker
+permissions:
+  ai:
+    skills: false
